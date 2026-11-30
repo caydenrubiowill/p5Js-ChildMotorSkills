@@ -1,7 +1,7 @@
 
 const GAME_TIME = 30;
 const POUR_TIME = 3000;
-const pouringSound = new Audio("/assets/sounds/pouring_water.mp3");
+const pouringSound = new Audio("../../assets/sounds/pouring_water.mp3");
 pouringSound.loop = true;
 const buttonSound = new Audio("./confirmation_002.wav");
 buttonSound.volume = 0.5;
